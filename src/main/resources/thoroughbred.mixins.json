@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "net.memeland.thoroughbredmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "thoroughbred.refmap.json",
+  "mixins": [
+    "AbstractHorseMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}

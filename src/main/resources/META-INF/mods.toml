@@ -2,26 +2,21 @@ modLoader="javafml"
 loaderVersion="${loader_version_range}"
 license="MIT License"
 [[mods]]
-modId="templatemod"
-version="0.0.1-1.19.2"
-displayName="Template Mod"
+modId="thoroughbred"
+version="1.0.1-1.19.2"
+displayName="Thoroughbred Mod"
+credits="Thanks to the Forge and Mixin teams"
 authors="zzzaitegui"
-description='''A Forge 1.19.2 template mod.'''
-[[dependencies.templatemod]]
+description='''This mod improves horse breeding mechanics to allow for unlimited speed potential through selective breeding.'''
+[[dependencies.thoroughbred]]
 modId="forge"
 mandatory=true
 versionRange="${forge_version_range}"
 ordering="NONE"
 side="BOTH"
-[[dependencies.templatemod]]
+[[dependencies.thoroughbred]]
 modId="minecraft"
 mandatory=true
 versionRange="${minecraft_version_range}"
-ordering="NONE"
-side="BOTH"
-[[dependencies.templatemod]]
-modId="geckolib3"
-mandatory=true
-versionRange="[3.1.40,)"
 ordering="NONE"
 side="BOTH"

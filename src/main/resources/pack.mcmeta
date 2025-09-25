@@ -1,6 +1,6 @@
 {
     "pack": {
-        "description": "Template Mod resources",
+        "description": "This mod improves horse breeding mechanics to allow for unlimited speed potential through selective breeding.",
         "pack_format": 9,
         "forge:resource_pack_format": 9,
         "forge:data_pack_format": 10
